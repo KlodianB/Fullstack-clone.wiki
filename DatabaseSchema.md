@@ -64,7 +64,6 @@ Here's an overview of the database schema for my Facebook clone project:
 + `like_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + `post_id` (Foreign Key to Post)
-+ `comment_id` (Foreign Key to Comment, Nullable)
 
 ### Friend Table
 
