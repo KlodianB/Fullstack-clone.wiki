@@ -67,7 +67,14 @@ Here's an overview of the database schema for my Facebook clone project:
 
 ### Friend Table
 
-
+| Column Name    | Data-Type | Details               |
+|----------------|-----------|-----------------------|
+| friendship_id  | integer   | not null, primary key |
+| user_id        | integer   | not null, foreign key |
+| friend_user_id | integer   | not null, foreign key |
+| Status         | string    | not null              |
+| Created_at     | datetime  | not null              |
+| Updated_at     | datetime  | not null              |
 
 + `friendship_id` (Primary Key)
 + `user_id` (Foreign Key to User)
