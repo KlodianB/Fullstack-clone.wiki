@@ -5,7 +5,7 @@ Here's an overview of the database schema for our Facebook clone project:
 + username
 + email
 + password_hash
-+ profile_picture
++ profile_picture 
 
 ### Post Table
 + `post_id` (Primary Key)
