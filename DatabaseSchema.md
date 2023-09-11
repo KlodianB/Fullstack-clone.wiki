@@ -5,6 +5,7 @@ Here's an overview of the database schema for our Facebook clone project:
 + username
 + email
 + password_hash
++ session_token
 + profile_picture 
 
 ### Post Table
