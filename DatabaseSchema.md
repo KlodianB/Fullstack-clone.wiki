@@ -8,6 +8,16 @@ Here's an overview of the database schema for our Facebook clone project:
 + session_token
 + profile_picture 
 
+| Column Name     | Data-Type | Details               |
+|-----------------|-----------|-----------------------|
+| User ID         | string    | not null, primary key |
+| Username        | string    | not null              |
+| Email           | string    | not null              |
+| Password_digest | string    | not null              |
+| Session_token   | string    | not null              |
+| Created_at      | datetime  | not null              |
+| Updated_at      | datetime  | not null              |
+
 ### Post Table
 + `post_id` (Primary Key)
 + `user_id` (Foreign Key to User)
