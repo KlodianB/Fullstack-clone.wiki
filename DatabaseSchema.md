@@ -1,12 +1,6 @@
 # Database Schema
-Here's an overview of the database schema for our Facebook clone project:
+Here's an overview of the database schema for my Facebook clone project:
 ### User Table
-+ `user_id` (Primary Key)
-+ username
-+ email
-+ password_hash
-+ session_token
-+ profile_picture 
 
 | Column Name     | Data-Type | Details               |
 |-----------------|-----------|-----------------------|
@@ -18,7 +12,23 @@ Here's an overview of the database schema for our Facebook clone project:
 | Created_at      | datetime  | not null              |
 | Updated_at      | datetime  | not null              |
 
++ `user_id` (Primary Key)
++ username
++ email
++ password_hash
++ session_token
++ profile_picture 
+
+
 ### Post Table
+| Column Name | Data-Type | Details               |
+|-------------|-----------|-----------------------|
+| post_id     | string    | not null, primary key |
+| user_id     | string    | not null              |
+| content     | string    | not null              |
+| Created_at  | datetime  | not null              |
+| Updated_at  | datetime  | not null              |
+
 + `post_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + content
