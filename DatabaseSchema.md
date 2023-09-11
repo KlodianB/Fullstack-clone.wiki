@@ -23,8 +23,8 @@ Here's an overview of the database schema for my Facebook clone project:
 ### Post Table
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
-| post_id     | string    | not null, primary key |
-| user_id     | string    | not null              |
+| post_id     | integer   | not null, primary key |
+| user_id     | integer   | not null              |
 | content     | string    | not null              |
 | Created_at  | datetime  | not null              |
 | Updated_at  | datetime  | not null              |
