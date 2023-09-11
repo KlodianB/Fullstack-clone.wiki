@@ -4,7 +4,7 @@ Here's an overview of the database schema for my Facebook clone project:
 
 | Column Name     | Data-Type | Details               |
 |-----------------|-----------|-----------------------|
-| User ID         | string    | not null, primary key |
+| User ID         | integer   | not null, primary key |
 | Username        | string    | not null              |
 | Email           | string    | not null              |
 | Password_digest | string    | not null              |
