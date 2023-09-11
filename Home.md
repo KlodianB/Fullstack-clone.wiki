@@ -6,9 +6,3 @@ Welcome to the design documentation for my Facebook clone project. This reposito
 
 [Database Schema](DatabaseSchema)
 
-[Core Features](#core-features)
-## Core Features
-[Profile Page](ProfilePage.md)
-[User Posts](UserPosts.md)
-[Comments/Likes](CommentsLikes.md)
-[Friends](Friends.md)
