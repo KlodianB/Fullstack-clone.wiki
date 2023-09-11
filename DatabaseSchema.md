@@ -41,6 +41,7 @@ Here's an overview of the database schema for my Facebook clone project:
 | comment_id  | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | post_id     | integer   | not null, foreign key |
+| content     | string    | not null              |
 | Created_at  | datetime  | not null              |
 | Updated_at  | datetime  | not null              |
 
