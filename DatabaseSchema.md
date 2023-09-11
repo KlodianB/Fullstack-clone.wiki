@@ -24,7 +24,7 @@ Here's an overview of the database schema for my Facebook clone project:
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
 | post_id     | integer   | not null, primary key |
-| user_id     | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
 | content     | string    | not null              |
 | Created_at  | datetime  | not null              |
 | Updated_at  | datetime  | not null              |
@@ -39,8 +39,8 @@ Here's an overview of the database schema for my Facebook clone project:
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
 | comment_id  | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| post_id     | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
+| post_id     | integer   | not null, foreign key |
 | Created_at  | datetime  | not null              |
 | Updated_at  | datetime  | not null              |
 
@@ -51,12 +51,24 @@ Here's an overview of the database schema for my Facebook clone project:
 + timestamp
 
 ### Like Table
+
+| Column Name | Data-Type | Details               |
+|-------------|-----------|-----------------------|
+| like_id     | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| post_id     | integer   | not null, foreign key |
+| Created_at  | datetime  | not null              |
+| Updated_at  | datetime  | not null              |
+
 + `like_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + `post_id` (Foreign Key to Post)
 + `comment_id` (Foreign Key to Comment, Nullable)
 
 ### Friend Table
+
+
+
 + `friendship_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + `friend_user_id` (Foreign Key to User)
