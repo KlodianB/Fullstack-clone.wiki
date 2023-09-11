@@ -35,6 +35,15 @@ Here's an overview of the database schema for my Facebook clone project:
 + timestamp
 
 ### Comment Table
+
+| Column Name | Data-Type | Details               |
+|-------------|-----------|-----------------------|
+| comment_id  | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| post_id     | integer   | not null              |
+| Created_at  | datetime  | not null              |
+| Updated_at  | datetime  | not null              |
+
 + `comment_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + `post_id` (Foreign Key to Post)
