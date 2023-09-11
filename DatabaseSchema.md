@@ -6,13 +6,13 @@ Here's an overview of the database schema for our Facebook clone project:
 + email
 + password_hash
 + profile_picture
-...
+
 ### Post Table
 + `post_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + content
 + timestamp
-...
+
 ### Comment Table
 + `comment_id` (Primary Key)
 + `user_id` (Foreign Key to User)
