@@ -13,11 +13,11 @@ Here's an overview of the database schema for my Facebook clone project:
 | Updated_at      | datetime  | not null              |
 
 + `user_id` (Primary Key)
-+ username
-+ email
-+ password_hash
-+ session_token
-+ profile_picture 
++ `username`
++ `email`
++ `password_hash`
++ `session_token`
++ `profile_picture` 
 
 
 ### Post Table
@@ -31,8 +31,8 @@ Here's an overview of the database schema for my Facebook clone project:
 
 + `post_id` (Primary Key)
 + `user_id` (Foreign Key to User)
-+ content
-+ timestamp
++ `content`
++ `timestamp`
 
 ### Comment Table
 
@@ -48,8 +48,8 @@ Here's an overview of the database schema for my Facebook clone project:
 + `comment_id` (Primary Key)
 + `user_id` (Foreign Key to User)
 + `post_id` (Foreign Key to Post)
-+ content
-+ timestamp
++ `content`
++ `timestamp`
 
 ### Like Table
 
