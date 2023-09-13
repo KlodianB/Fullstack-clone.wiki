@@ -1,82 +1,95 @@
 # Database Schema
 Here's an overview of the database schema for my Facebook clone project:
-### User Table
+### Users Table
 
-| Column Name     | Data-Type | Details               |
-|-----------------|-----------|-----------------------|
-| User ID         | integer   | not null, primary key |
-| Username        | string    | not null              |
-| Email           | string    | not null              |
-| Password_digest | string    | not null              |
-| Session_token   | string    | not null              |
-| Created_at      | datetime  | not null              |
-| Updated_at      | datetime  | not null              |
+| Column Name     | Data-Type | Details                  |
+|-----------------|-----------|--------------------------|
+| ID              | integer   | not null, primary key    |
+| Email           | string    | not null, indexed, unique|
+| First Name      | string    | not null                 |
+| Last Name       | string    | not null                 |
+| Gender          | string    | not null                 |
+| Birthday        | date      | not null
+| Password_digest | string    | not null                 |
+| Session_token   | string    | not null, unique         |
+| Created_at      | datetime  | not null                 |
+| Updated_at      | datetime  | not null                 |
 
-+ `user_id` (Primary Key)
-+ `username`
-+ `email`
-+ `password_hash`
-+ `session_token`
-+ `profile_picture` 
++ index on: `email, unique: true`
++ unique `session_token`
++ `has_many :posts`
++ `has_many :likes`
++ `has_many :comments`
++ `has_many :friends`
+
+### Posts Table
+| Column Name | Data-Type | Details                        |
+|-------------|-----------|--------------------------------|
+| post_id     | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| content     | string    | not null                       |
+| Created_at  | datetime  | not null                       |
+| Updated_at  | datetime  | not null                       |
+
++ index on `user_id`
++ `author_id` references `users`
++ `belongs_to :user`
++ `has_many :likes`
++ `has_many :comments`
 
 
-### Post Table
-| Column Name | Data-Type | Details               |
-|-------------|-----------|-----------------------|
-| post_id     | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| content     | string    | not null              |
-| Created_at  | datetime  | not null              |
-| Updated_at  | datetime  | not null              |
-
-+ `post_id` (Primary Key)
-+ `user_id` (Foreign Key to User)
-+ `content`
-+ `timestamp`
-
-### Comment Table
+### Comments Table
 
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
 | comment_id  | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
+| author_id   | integer   | not null, foreign key |
 | post_id     | integer   | not null, foreign key |
 | content     | string    | not null              |
 | Created_at  | datetime  | not null              |
 | Updated_at  | datetime  | not null              |
 
-+ `comment_id` (Primary Key)
-+ `user_id` (Foreign Key to User)
-+ `post_id` (Foreign Key to Post)
-+ `content`
-+ `timestamp`
++ index on `author_id`
++ index on `post_id`
++ `user_id` references `users`
++ `post_id` references `posts`
++ `belongs_to :author`
++ `belongs_to :post`
++ `has_many :likes` 
+
 
 ### Like Table
 
-| Column Name | Data-Type | Details               |
-|-------------|-----------|-----------------------|
-| like_id     | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| post_id     | integer   | not null, foreign key |
-| Created_at  | datetime  | not null              |
-| Updated_at  | datetime  | not null              |
+| Column Name | Data-Type | Details                        |
+|-------------|-----------|--------------------------------|
+| like_id     | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| post_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
+| Created_at  | datetime  | not null                       |
+| Updated_at  | datetime  | not null                       |
 
-+ `like_id` (Primary Key)
-+ `user_id` (Foreign Key to User)
-+ `post_id` (Foreign Key to Post)
++ indexed on `[:user_id`, :post_id, :comment_id]`
++ `user_id` references `users`
++ `post_id` references `posts`
++ `comment_id` references `comments`
++ `belongs_to :liker`
++ `belongs_to :comment`
++ `belongs_to :post`
 
-### Friend Table
 
-| Column Name    | Data-Type | Details               |
-|----------------|-----------|-----------------------|
-| friendship_id  | integer   | not null, primary key |
-| user_id        | integer   | not null, foreign key |
-| friend_user_id | integer   | not null, foreign key |
-| Status         | string    | not null              |
-| Created_at     | datetime  | not null              |
-| Updated_at     | datetime  | not null              |
+### Friends Table
 
-+ `friendship_id` (Primary Key)
-+ `user_id` (Foreign Key to User)
-+ `friend_user_id` (Foreign Key to User)
-+ `status` (e.g., Pending, Accepted)
+| Column Name    | Data-Type | Details                        |
+|----------------|-----------|--------------------------------|
+| friendship_id  | integer   | not null, primary key          |
+| user_id        | integer   | not null, indexed, foreign key |
+| friend_user_id | integer   | not null, indexed, foreign key |
+| Status         | string    | not null                       |
+| Created_at     | datetime  | not null                       |
+| Updated_at     | datetime  | not null                       |
+
++ `user_id` references `users` 
++ `friend_user_id` references `users`
++ `belongs_to :user`
++ `belongs_to :friend_user`
