@@ -69,7 +69,7 @@ Here's an overview of the database schema for my Facebook clone project:
 | Created_at  | datetime  | not null                       |
 | Updated_at  | datetime  | not null                       |
 
-+ indexed on `[:user_id`, :post_id, :comment_id]`
++ indexed on `[:user_id, :post_id, :comment_id]`
 + `user_id` references `users`
 + `post_id` references `posts`
 + `comment_id` references `comments`
