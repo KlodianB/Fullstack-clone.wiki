@@ -1,5 +1,5 @@
 # Feature List
-Here's a list of the key features for our Facebook clone project:
+Here's a list of the key features for my Facebook clone project:
 
 ## Hosting on Render
 ## User Auth
