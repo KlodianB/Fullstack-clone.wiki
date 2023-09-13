@@ -1,7 +1,7 @@
 # Feature List
 Here's a list of the key features for our Facebook clone project:
 
-# Profile Page
+## Profile Page
 + Users can create and customize their profiles.
 + Display user information, profile picture, and cover photo.
 + Provide an option to update profile details.
