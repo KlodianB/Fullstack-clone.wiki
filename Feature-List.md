@@ -1,6 +1,10 @@
 # Feature List
 Here's a list of the key features for our Facebook clone project:
 
+## Hosting on Render
+## User Auth
++ Users can sign in, sign out and sign up
++ Users must be logged in to view sites core features
 ## Profile Page
 + Users can create and customize their profiles.
 + Display user information, profile picture, and cover photo.
@@ -17,8 +21,4 @@ Here's a list of the key features for our Facebook clone project:
 + Users can send and accept friend requests.
 + Implement a friend list and allow users to unfriend.
 + Show friends' activity and posts in a dedicated section.****
-## User Auth
-+ Users can sign in, sign out and sign up
-+ Users must be logged in to view sites core features
-## Hosting on Render
 ## Production ReadMe
