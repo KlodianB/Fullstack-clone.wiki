@@ -1,6 +1,6 @@
 # Database Schema
-Here's an overview of the database schema for my Facebook clone project:
-### Users Table
+
+## `users`
 
 | Column Name      | Data-Type | Details                  |
 |------------------|-----------|--------------------------|
@@ -22,7 +22,7 @@ Here's an overview of the database schema for my Facebook clone project:
 + `has_many :comments`
 + `has_many :friends`
 
-### Posts Table
+## `posts`
 | Column Name | Data-Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `post_id`   | integer   | not null, primary key          |
@@ -38,7 +38,7 @@ Here's an overview of the database schema for my Facebook clone project:
 + `has_many :comments`
 
 
-### Comments Table
+## `comments`
 
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
@@ -58,7 +58,7 @@ Here's an overview of the database schema for my Facebook clone project:
 + `has_many :likes` 
 
 
-### Like Table
+## `likes`
 
 | Column Name  | Data-Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -78,7 +78,7 @@ Here's an overview of the database schema for my Facebook clone project:
 + `belongs_to :post`
 
 
-### Friends Table
+## `friends`
 
 | Column Name     | Data-Type | Details                        |
 |-----------------|-----------|--------------------------------|
