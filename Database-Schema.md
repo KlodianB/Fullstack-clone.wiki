@@ -25,7 +25,7 @@
 ## `posts`
 | Column Name | Data-Type | Details                        |
 |-------------|-----------|--------------------------------|
-| `post_id`   | integer   | not null, primary key          |
+| `id`        | integer   | not null, primary key          |
 | `author_id` | integer   | not null, indexed, foreign key |
 | `content`   | string    | not null                       |
 | `created_at`| datetime  | not null                       |
@@ -42,7 +42,7 @@
 
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
-| `comment_id`| integer   | not null, primary key |
+| `id`        | integer   | not null, primary key |
 | `author_id` | integer   | not null, foreign key |
 | `post_id`   | integer   | not null, foreign key |
 | `content`   | string    | not null              |
@@ -62,7 +62,7 @@
 
 | Column Name  | Data-Type | Details                        |
 |--------------|-----------|--------------------------------|
-| `like_id`    | integer   | not null, primary key          |
+| `id`         | integer   | not null, primary key          |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
 | `comment_id` | integer   | not null, indexed, foreign key |
@@ -82,7 +82,7 @@
 
 | Column Name     | Data-Type | Details                        |
 |-----------------|-----------|--------------------------------|
-| `friendship_id` | integer   | not null, primary key          |
+| `id`            | integer   | not null, primary key          |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `friend_user_id`| integer   | not null, indexed, foreign key |
 | `status`        | string    | not null                       |
