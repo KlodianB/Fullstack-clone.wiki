@@ -29,7 +29,7 @@ Here's an overview of the database schema for my Facebook clone project:
 | `author_id` | integer   | not null, indexed, foreign key |
 | `content`   | string    | not null                       |
 | `created_at`| datetime  | not null                       |
-| `updated_at | datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 
 + index on `user_id`
 + `author_id` references `users`
