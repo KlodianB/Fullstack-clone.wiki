@@ -2,18 +2,18 @@
 Here's an overview of the database schema for my Facebook clone project:
 ### Users Table
 
-| Column Name     | Data-Type | Details                  |
-|-----------------|-----------|--------------------------|
-| ID              | integer   | not null, primary key    |
-| Email           | string    | not null, indexed, unique|
-| First Name      | string    | not null                 |
-| Last Name       | string    | not null                 |
-| Gender          | string    | not null                 |
-| Birthday        | date      | not null
-| Password_digest | string    | not null                 |
-| Session_token   | string    | not null, unique         |
-| Created_at      | datetime  | not null                 |
-| Updated_at      | datetime  | not null                 |
+| Column Name      | Data-Type | Details                  |
+|------------------|-----------|--------------------------|
+| `id`             | integer   | not null, primary key    |
+| `email`          | string    | not null, indexed, unique|
+| `first_name`     | string    | not null                 |
+| `last_name`      | string    | not null                 |
+| `gender`         | string    | not null                 |
+| `birthday`       | date      | not null
+| `password_digest`| string    | not null                 |
+| `session_token`  | string    | not null, unique         |
+| `created_at`     | datetime  | not null                 |
+| `updated_at`     | datetime  | not null                 |
 
 + index on: `email, unique: true`
 + unique `session_token`
@@ -25,11 +25,11 @@ Here's an overview of the database schema for my Facebook clone project:
 ### Posts Table
 | Column Name | Data-Type | Details                        |
 |-------------|-----------|--------------------------------|
-| post_id     | integer   | not null, primary key          |
-| author_id   | integer   | not null, indexed, foreign key |
-| content     | string    | not null                       |
-| Created_at  | datetime  | not null                       |
-| Updated_at  | datetime  | not null                       |
+| `post_id`   | integer   | not null, primary key          |
+| `author_id` | integer   | not null, indexed, foreign key |
+| `content`   | string    | not null                       |
+| `created_at`| datetime  | not null                       |
+| `updated_at | datetime  | not null                       |
 
 + index on `user_id`
 + `author_id` references `users`
@@ -42,12 +42,12 @@ Here's an overview of the database schema for my Facebook clone project:
 
 | Column Name | Data-Type | Details               |
 |-------------|-----------|-----------------------|
-| comment_id  | integer   | not null, primary key |
-| author_id   | integer   | not null, foreign key |
-| post_id     | integer   | not null, foreign key |
-| content     | string    | not null              |
-| Created_at  | datetime  | not null              |
-| Updated_at  | datetime  | not null              |
+| `comment_id`| integer   | not null, primary key |
+| `author_id` | integer   | not null, foreign key |
+| `post_id`   | integer   | not null, foreign key |
+| `content`   | string    | not null              |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 
 + index on `author_id`
 + index on `post_id`
@@ -60,14 +60,14 @@ Here's an overview of the database schema for my Facebook clone project:
 
 ### Like Table
 
-| Column Name | Data-Type | Details                        |
-|-------------|-----------|--------------------------------|
-| like_id     | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| post_id     | integer   | not null, indexed, foreign key |
-| comment_id  | integer   | not null, indexed, foreign key |
-| Created_at  | datetime  | not null                       |
-| Updated_at  | datetime  | not null                       |
+| Column Name  | Data-Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `like_id`    | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `post_id`    | integer   | not null, indexed, foreign key |
+| `comment_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 + indexed on `[:user_id, :post_id, :comment_id]`
 + `user_id` references `users`
@@ -80,14 +80,14 @@ Here's an overview of the database schema for my Facebook clone project:
 
 ### Friends Table
 
-| Column Name    | Data-Type | Details                        |
-|----------------|-----------|--------------------------------|
-| friendship_id  | integer   | not null, primary key          |
-| user_id        | integer   | not null, indexed, foreign key |
-| friend_user_id | integer   | not null, indexed, foreign key |
-| Status         | string    | not null                       |
-| Created_at     | datetime  | not null                       |
-| Updated_at     | datetime  | not null                       |
+| Column Name     | Data-Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| `friendship_id` | integer   | not null, primary key          |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `friend_user_id`| integer   | not null, indexed, foreign key |
+| `status`        | string    | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 + `user_id` references `users` 
 + `friend_user_id` references `users`
