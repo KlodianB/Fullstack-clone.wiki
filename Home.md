@@ -6,3 +6,5 @@ Welcome to the design documentation for my Facebook clone project. This reposito
 
 [Database Schema](DatabaseSchema)
 
+[Sample State](SampleState)
+
