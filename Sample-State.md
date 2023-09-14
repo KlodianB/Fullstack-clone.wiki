@@ -62,7 +62,9 @@
                 userId: 3,
             }
         },
-        session: { currentUserId: 1 },
+        session: { 
+           currentUserId: 1 
+        },
         errors: {
             login: ["Password is invalid."]
         },
