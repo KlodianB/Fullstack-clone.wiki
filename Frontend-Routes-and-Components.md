@@ -1,7 +1,7 @@
 + `/`
    + `root`
-      + `Login/SignUp Form` if logged out
-   + `Home Page` if logged in
+      + `/login` or `/signupForm` if logged out
+   + `/home` if logged in
       + `PostForm`
       + `PostIndex`
          + `PostIndexItem`
@@ -9,7 +9,7 @@
             + `Comments`
             + `CommentForm`
 
-+ `users/:userID`
++ `users/:userId`
    + `Bio`
    + `PostForm`
    + `FriendList`
