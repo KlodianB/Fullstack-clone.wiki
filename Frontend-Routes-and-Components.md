@@ -1,13 +1,13 @@
 + `/`
-   + `root`
+   + `Splash`
       + `LoginForm` or `SignupForm` if logged out
-   + `Feed` if logged in
-      + `PostForm`
-      + `PostIndex`
-         + `PostIndexItem`
-            + `Likes`
-            + `Comments`
-            + `CommentForm`
+      + `Feed` if logged in
+         + `PostForm`
+         + `PostIndex`
+            + `PostIndexItem`
+               + `Likes`
+               + `Comments`
+               + `CommentForm`
 
 + `users/:userId`
    + `Bio`
