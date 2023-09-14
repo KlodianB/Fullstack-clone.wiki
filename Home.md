@@ -11,3 +11,5 @@ Welcome to the facebook clone wiki!
 
 + [Backend Routes](https://github.com/KlodianB/Fullstack-clone/wiki/Backend-Routes)
 
++ [Frontend Routes and Components](https://github.com/KlodianB/Fullstack-clone/wiki/Frontend-Routes-and-Components)
+
