@@ -9,7 +9,7 @@
                + `Comments`
                + `CommentForm`
 
-+ `users/:userId`
++ `users/:Id`
    + `Bio`
    + `PostForm`
    + `FriendList`
