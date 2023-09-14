@@ -1,6 +1,6 @@
 + `/`
    + `root`
-      + `/login` or `/signupForm` if logged out
+      + `LoginForm` or `SignupForm` if logged out
    + `/home` if logged in
       + `PostForm`
       + `PostIndex`
