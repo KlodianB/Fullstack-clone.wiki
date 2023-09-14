@@ -1,7 +1,7 @@
 + `/`
    + `root`
       + `LoginForm` or `SignupForm` if logged out
-   + `/home` if logged in
+   + `Feed` if logged in
       + `PostForm`
       + `PostIndex`
          + `PostIndexItem`
