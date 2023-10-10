@@ -2,7 +2,7 @@
 Welcome to the facebook clone wiki!
 # Facebook Clone Design Docs
 
-[Facebook Clone Live](https://github.com/KlodianB/Fullstack-clone/wiki)
+[Facebook Clone Live](https://clone-web-service.onrender.com/)
 + [Feature List](https://github.com/KlodianB/Fullstack-clone/wiki/Feature-List)
 
 + [Database Schema](https://github.com/KlodianB/Fullstack-clone/wiki/Database-Schema)
